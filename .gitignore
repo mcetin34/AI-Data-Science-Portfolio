@@ -1,0 +1,21 @@
+.venv/
+.venv_old/
+__pycache__/
+*.pyc
+.env
+.env.*
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+.git/
+# Third-party data and data-containing artifacts
+data/country_clusters.csv
+data/delivery_clusters.csv
+data/financial_selected_stocks.csv
+data/supply_chain_data.csv
+models/electricity_history.csv
+models/weekly_sales_history.csv
+models/fashion_recommendation_model.pkl
+models/job_recommendation_model.pkl
+
+# Third-party pretrained weights
+yolo11n.pt

@@ -1,0 +1,9 @@
+.venv/
+.venv_old/
+__pycache__/
+*.pyc
+.env
+.env.*
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+.git/

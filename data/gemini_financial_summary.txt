@@ -1,0 +1,30 @@
+
+Analysis Period:
+2013-02-08 00:00:00 - 2018-02-07 00:00:00
+
+Selected Stocks:
+['AAPL' 'AMZN' 'MSFT']
+
+Risk and Return Analysis:
+Name  Average_Return  Volatility  Min_Return  Max_Return
+AAPL        0.000786    0.014593   -0.079927    0.081982
+AMZN        0.001508    0.018235   -0.109972    0.141311
+MSFT        0.001039    0.014210   -0.113995    0.104522
+
+Daily Return Correlation:
+Name    AAPL    AMZN    MSFT
+Name                        
+AAPL  1.0000  0.2877  0.3666
+AMZN  0.2877  1.0000  0.4027
+MSFT  0.3666  0.4027  1.0000
+
+Final Cumulative Price Returns (%):
+Name
+AAPL    135.12
+AMZN    440.86
+MSFT    225.26
+
+Data Notes:
+Daily returns and volatility are expressed as decimal ratios.
+Cumulative returns above are expressed as percentages.
+The data is historical, not current market data.

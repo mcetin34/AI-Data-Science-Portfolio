@@ -1,0 +1,67 @@
+
+Total Revenue:
+577604.82
+
+Total Products Sold:
+46099
+
+Revenue by Product:
+Product type
+cosmetics    161521.265999
+haircare     174455.390605
+skincare     241628.162133
+
+Sales by Product:
+Product type
+cosmetics    11757
+haircare     13611
+skincare     20731
+
+Stock by Product:
+Product type
+cosmetics    1525
+haircare     1644
+skincare     1608
+
+Low Stock Products:
+  SKU  Stock levels
+SKU68             0
+ SKU2             1
+SKU34             1
+SKU16             2
+SKU33             4
+SKU47             4
+SKU24             4
+ SKU8             5
+SKU57             5
+SKU87             5
+
+Supplier Performance:
+               Lead time  Defect rates  Manufacturing costs
+Supplier name                                              
+Supplier 1         14.78          1.80                45.25
+Supplier 2         18.55          2.36                41.62
+Supplier 3         20.13          2.47                43.63
+Supplier 4         15.22          2.34                62.71
+Supplier 5         18.06          2.67                44.77
+
+Manufacturing and Quality Analysis:
+              Production volumes  Manufacturing costs  Defect rates
+Product type                                                       
+cosmetics                  12461                43.05          1.92
+haircare                   19957                48.46          2.48
+skincare                   24366                48.99          2.33
+
+Quality Inspection Results:
+Inspection results
+Pending    41
+Fail       36
+Pass       23
+
+Transportation Analysis:
+                      Shipping costs  Shipping times   Costs
+Transportation modes                                        
+Air                             6.02            5.12  561.71
+Rail                            5.47            6.57  541.75
+Road                            5.54            4.72  553.39
+Sea                             4.97            7.12  417.82
