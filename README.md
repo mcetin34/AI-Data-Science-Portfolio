@@ -1,12 +1,3 @@
----
-title: Applied AI Data Science Studio
-emoji: 🚀
-colorFrom: blue
-colorTo: indigo
-sdk: docker
-app_port: 7860
----
-
 # 🚀 Applied AI & Data Science Studio
 
 ### 21 Projects | 10 Categories | 17 Machine Learning & Deep Learning Models
